@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi there, I'm Lalit Gavali 👋
 
-<!--
-**lalitgavali06-eng/lalitgavali06-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I'm currently learning **Python** and building my foundation in programming.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on: Python basics and small practice projects
+- 📚 Learning: Data structures, problem-solving, and clean coding practices
+- 💬 Ask me about: my learning journey — always happy to connect with fellow beginners
+- ⚡ Fun fact: Every expert was once a beginner!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Languages & Tools
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+
+---
+
+### 📌 Projects
+Check out my [myprojects](https://github.com/lalitgavali06-eng/myprojects) repository for my practice work as I learn.
+
+---
+
+### 📫 Connect with me
+Feel free to reach out — always open to learning together!
